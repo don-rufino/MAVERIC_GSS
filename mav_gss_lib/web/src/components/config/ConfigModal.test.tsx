@@ -115,7 +115,8 @@ describe('ConfigModal', () => {
     expect(screen.getByText('Catalog identifier')).toBeTruthy()
     expect(screen.getByText('Auto-refresh')).toBeTruthy()
     expect(screen.getByText('Refresh interval')).toBeTruthy()
-    expect(screen.getAllByRole('switch').length).toBe(1)
+    expect(screen.getByRole('switch', { name: 'Auto-refresh' })).toBeTruthy()
+    expect(screen.getByRole('switch', { name: 'Publish Received Power' })).toBeTruthy()
   })
 
   it('Mission pane renders dynamic mission config', async () => {
